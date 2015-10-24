@@ -1,5 +1,7 @@
 ### Getting Oriented
 
+[sparql11/index.html](https://github.com/timrdf/rdf-tests/blob/gh-pages/sparql11/index.html) is a work in progress of a disbanded WG.
+
 *Tests are divided into collections (corresponding to directories) for manageability.  Each collection of tests has a manifest file within its directory (usually named manifest.ttl, but sometimes manifest.n3). There is also a number of overall manifests containing entries pointing to the individual test collection manifests:*
 
 ```
