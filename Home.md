@@ -68,3 +68,39 @@ bash-3.2$ find . -name manifest.ttl -o -name manifest.nt
 ./data-sparql11/syntax-update-2/manifest.ttl
 ./data-sparql11/update-silent/manifest.ttl
 ```
+
+[data-sparql11/manifest-all.ttl](https://github.com/w3c/rdf-tests/blob/gh-pages/sparql11/data-sparql11/manifest-all.ttl#L57):
+
+```
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:	<http://www.w3.org/2000/01/rdf-schema#> .
+@prefix mf:     <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#> .
+@prefix qt:     <http://www.w3.org/2001/sw/DataAccess/tests/test-query#> .
+...
+<http://www.w3.org/TR/sparql11-query/> rdfs:label "SPARQL 1.1 Query Language" ;
+	mf:conformanceRequirement (
+		<aggregates/manifest.ttl>
+...
+```
+
+[aggregates/manifest.ttl](https://github.com/w3c/rdf-tests/blob/gh-pages/sparql11/data-sparql11/aggregates/manifest.ttl#L13):
+
+```
+<>  rdf:type mf:Manifest ;
+    rdfs:label "Aggregates" ;
+    mf:entries
+    ( 
+    :agg01
+...
+:agg01 rdf:type mf:QueryEvaluationTest ;
+    mf:name "COUNT 1";
+	mf:feature sparql:count ;
+    rdfs:comment    "Simple count" ;
+    dawgt:approval dawgt:Approved ;
+    dawgt:approvedBy <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> ;
+    mf:action
+         [ qt:query  <agg01.rq> ;
+           qt:data   <agg01.ttl> ] ;
+    mf:result  <agg01.srx>
+    .
+```
