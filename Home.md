@@ -1,3 +1,5 @@
+http://www.w3.org/2009/sparql/implementations/#sparql11-query
+
 ### Getting Oriented
 
 [sparql11/index.html](https://github.com/timrdf/rdf-tests/blob/gh-pages/sparql11/index.html) is a work in progress of a disbanded WG.
